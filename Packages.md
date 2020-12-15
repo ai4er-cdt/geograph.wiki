@@ -5,9 +5,7 @@
 ## SatPy. <https://www.youtube.com/watch?v=G-fz8L9xHIs>
   - <https://satpy.readthedocs.io/en/stable/>
   - on `pip`, `conda-forge`
-  - Weather satellite data.
   - Works with sentinel etc.
-  - Access to geostationary satellites.
   - works with `xarray` and `dask` for performance enhancements.
   - Reads satellite data formats automatically! NetCDF, HDF5, custom-binary etc.
     - use Scene object to specify format of data and turn the data into a `xarray.Dataarray`.
@@ -36,19 +34,16 @@ Resolutions:
 
 OpenCV doesn’t work well with geospatial data.
 
-GDAL
+## GDAL
   - Extensive library for reading and writing both raster and vector geospatial data.
  
-PROJ4 or PROJ5
+## PROJ4 or PROJ5
  - <https://proj.org//>
  - Used to transform between spaces in Python.
 
-Rasterio
+## Rasterio
  - <https://rasterio.readthedocs.io/en/latest/>
  - Read and write geospatial raster data represented by N-dimensional arrays.
  - Clip it, reproject it.
  - Seems to work well with Google Earth Engine.
  - Google Earth Engine is quite generous about providing more storage.
-
-
-  
