@@ -6,7 +6,7 @@ Then SSH to one of the JASMIN Sci servers that does not block SSH (not 3, 6, or 
 
 `git remote set-url origin git@github.com:ai4er-cdt/gtc-biodiversity.git` 
 
-to set the remote target with SSH - then you should be able to do `git push` successfully with no errors, since it will use your SSH key that is forwarded with your user-agent to JASMIN to connect to Github. To avoid doing this, if you ever need to clone from scratch this repository in the future, just clone from SSH instead of HTTPS. Setting your name and email in Git config is completely optional.
+to set the remote target with SSH - then you should be able to do `git push` successfully with no errors, since it will use your SSH key that is forwarded with your user-agent to JASMIN to connect to Github. To avoid doing this, if you ever need to clone this repository from scratch in the future, just clone from SSH instead of HTTPS. Setting your name and email in Git config is completely optional.
 
 ## Conda configuration
 
