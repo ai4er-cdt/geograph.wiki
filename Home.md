@@ -1,4 +1,4 @@
-![GeoGraph package](https://github.com/ai4er-cdt/gtc-biodiversity/docs/images/geograph_logo.png)
+[[https://github.com/ai4er-cdt/gtc-biodiversity/blob/master/docs/images/geograph_logo.png|alt=GeoGraph package]]
 
 
 Welcome to the gtc-biodiversity wiki!
